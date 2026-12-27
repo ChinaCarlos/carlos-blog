@@ -1,24 +1,11 @@
 ---
 layout: page
+title: 支持一下
 ---
 
-<script setup>
-
-</script>
-
-<style>
-.support_page {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    margin-top: 40px;
-}
-.passed-img {
-  width: 400px;
-  height:auto;
-}
-</style>
-
-<VPTeamPage class="support_page">
- <img class="passed-img" src="https://raw.githubusercontent.com/ChinaCarlos/carlos-blog/main/docs/interview/images/pass.png"></img>
-</VPTeamPage>
+<main class="collection">
+  <h1 class="marker">支持一下</h1>
+  <div class="note taped support">
+    <img src="../interview/images/pass.png" alt="支持 Carlos 的二维码" width="400">
+  </div>
+</main>

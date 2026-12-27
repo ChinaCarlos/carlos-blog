@@ -1,7 +1,8 @@
 <template>
   <Layout>
-    <template #doc-footer-before>
-      <BackTop></BackTop>
+    <template #doc-before>
+      <img v-if="frontmatter.icon" class="doc-doodle" :src="'/sketch/' + frontmatter.icon + '.svg'" alt="">
+      <BackTop />
     </template>
     <template #doc-after>
       <div style="margin-top: 24px">
@@ -32,7 +33,7 @@ import BackTop from './components/backTop.vue';
 import { watch } from "vue";
 import { inBrowser, useData } from "vitepress";
 
-const { isDark, page } = useData();
+const { isDark, page, frontmatter } = useData();
 
 const { Layout } = DefaultTheme;
 

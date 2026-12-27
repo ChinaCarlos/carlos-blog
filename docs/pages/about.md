@@ -1,78 +1,21 @@
 ---
 layout: page
+title: 关于我
 ---
 
-<script setup>
-import {
-  VPTeamPage,
-  VPTeamPageTitle,
-  VPTeamMembers
-} from 'vitepress/theme'
-const members = [
-  {
-    avatar: 'https://raw.githubusercontent.com/ChinaCarlos/carlos-blog/main/docs/interview/images/avatar.png',
-    name: 'Carlos',
-    title: '没有人能回到过去 但你可以现在开始',
-    links: [
-      { icon: 'github', link: 'https://github.com/ChinaCarlos' },
-      { icon: 'instagram', link: 'https://juejin.cn/post/7409865546197893171'}
-      ]
-  },
-
-]
-</script>
-
-<style>
-  .about_page {
-    margin-top:0!important;
-  }
- .github {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    flex-direction: column;
-    margin-top: 20px;
- }
- .github-content {
-  width: 100%;
-  display: flex;
-  flex-direction: row;
-  justify-content: center;
- }
-
-
-
-</style>
-
-<VPTeamPage class="about_page">
-
-  <VPTeamPageTitle class="title">
-    <template #title>
-      About Me
-    </template> 
-    <!-- <template #lead>
-     一个普通能解决问题的前端开发
-    </template> -->
-  </VPTeamPageTitle>
-  <VPTeamMembers
-    :members="members"
-  >
-
-  </VPTeamMembers>
-
-<div class="github">
-
-  <img src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ChinaCarlos&theme=aura_dark" />
-  <div class='github-content'>
-    <img src="http://github-profile-summary-cards.vercel.app/api/cards/stats?username=ChinaCarlos&theme=aura_dark" />
-      <img src="http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ChinaCarlos&theme=aura_dark" />
-  </div>
-
-  <div class='github-content'>
-    <img src="http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ChinaCarlos&theme=aura_dark" />
-    <img src="http://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=ChinaCarlos&theme=aura_dark&utcOffset=8" />
-  </div>
-
-</div>
-
-</VPTeamPage>
+<main class="collection">
+  <h1 class="marker">关于我</h1>
+  <article class="note taped bio">
+    <img src="../interview/images/avatar.png" alt="Carlos 的头像" width="90" height="90">
+    <h2>嗨，我是 Carlos !</h2>
+    <blockquote class="motto">没有人能回到过去，但你可以现在开始。</blockquote>
+    <p>我是一名软件开发者，每天跟电脑说得最多的两句话是「你怎么又不行了？」和「对不起，是我的问题。」</p>
+    <p>平时喜欢听歌、散步，偶尔也开会讨论一下晚饭吃什么。参会的就我一个，意见还不统一。</p>
+    <p>写博客主要是怕自己忘事。如果哪篇文章恰好帮到了你，那可太好了，说明除了半年后的我，这里还有别的读者。</p>
+    <div class="bio-links">
+      <a href="https://github.com/ChinaCarlos" target="_blank" rel="noopener">GitHub ↗</a>
+      <a href="https://juejin.cn/user/3544481218693597/posts" target="_blank" rel="noopener">掘金 ↗</a>
+      <a href="/pages/support.html">支持一下</a>
+    </div>
+  </article>
+</main>

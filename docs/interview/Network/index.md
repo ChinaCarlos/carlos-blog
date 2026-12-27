@@ -480,7 +480,7 @@ jsonp("http://xxx", "callback", function (value) {
 
 nginx 具体的配置：
 
-```tet
+```text
 #proxy服务器
 server {
     listen       81;

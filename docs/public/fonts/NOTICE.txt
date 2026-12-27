@@ -1,0 +1,7 @@
+ZCOOL KuaiLe
+Copyright 2018 The ZCOOL KuaiLe Project Authors (https://github.com/googlefonts/zcool-kuaile)
+Converted to a WOFF2 subset for the blog. See OFL-ZCOOL.txt.
+
+Chewy
+Copyright (c) 2010 by Font Diner, Inc DBA Sideshow. All rights reserved.
+Converted to WOFF2 for the blog. See LICENSE-Chewy.txt.

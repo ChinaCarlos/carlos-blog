@@ -1,0 +1,13 @@
+diff --git a/dist/client/theme-default/composables/outline.js b/dist/client/theme-default/composables/outline.js
+--- a/dist/client/theme-default/composables/outline.js
++++ b/dist/client/theme-default/composables/outline.js
+@@ -101,7 +101,8 @@ export function useActiveAnchor(container, marker) {
+         window.removeEventListener('scroll', onScroll);
+     });
+     function setActiveLink() {
+-        if (!isAsideEnabled.value) {
++        // A pending animation frame or trailing scroll callback can outlive the article.
++        if (!container.value || !marker.value || !isAsideEnabled.value) {
+             return;
+         }
+         const scrollY = window.scrollY;
